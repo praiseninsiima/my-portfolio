@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Software Engineer Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      scroll-behavior: smooth;
+      color: #222;
+    }
+
+    /* NAVBAR */
+    nav {
+      background: linear-gradient(90deg, #ff4d4d, #ff9933, #33cc33, #3399ff, #9933ff);
+      padding: 15px 0;
+      text-align: center;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav ul li {
+      display: inline;
+      margin: 0 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: yellow;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 100px 20px;
+      max-width: 1000px;
+      margin: 80px auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    #home { background: #ffcccc; }
+    #about { background: #ffe680; }
+    #projects { background: #b3ffb3; }
+    #contact { background: #b3e0ff; }
+
+    h1, h2 {
+      text-align: center;
+      color: #111;
+    }
+
+    /* PROJECT CARDS */
+    .project-card {
+      border: none;
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 10px;
+      background: white;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+      transition: transform 0.2s;
+    }
+
+    .project-card:hover {
+      transform: scale(1.03);
+    }
+
+    /* FORM */
+    form input, form textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    form input[type="submit"] {
+      background: #ff4d4d;
+      color: white;
+      cursor: pointer;
+      border: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    form input[type="submit"]:hover {
+      background: #ff9933;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: linear-gradient(90deg, #ff4d4d, #ff9933, #33cc33, #3399ff, #9933ff);
+      color: white;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Home Section -->
+<section id="home">
+  <h1>🌟 Welcome to My Portfolio 🌟</h1>
+  <p style="text-align:center;">Hi, I'm <strong>Your Name</strong>, a passionate Software Engineer who loves building creative, efficient, and user-friendly solutions. 🚀</p>
+</section>
+
+<!-- About Section -->
+<section id="about">
+  <h2>👨‍💻 About Me</h2>
+  <p>
+    I'm <strong>Your Name</strong>, a software engineer with skills in <b>web development, backend systems, and UI/UX design</b>.
+  </p>
+  <p>
+    My mission is to create impactful software that brings ideas to life and solves real-world problems. ✨
+  </p>
+</section>
+
+<!-- Projects Section -->
+<section id="projects">
+  <h2>💡 My Projects</h2>
+
+  <div class="project-card">
+    <h3>📦 Inventory Management System</h3>
+    <p>A business app to manage stock, sales, and reports. Built with <strong>HTML, CSS, JavaScript & PHP/MySQL</strong>.</p>
+  </div>
+
+  <div class="project-card">
+    <h3>🌐 Portfolio Website</h3>
+    <p>My own website showcasing skills & projects. Built with <strong>HTML, CSS, JavaScript</strong>.</p>
+  </div>
+
+  <div class="project-card">
+    <h3>💬 Chat Application</h3>
+    <p>Real-time messaging with <strong>Node.js, Express & Socket.IO</strong>.</p>
+  </div>
+
+  <div class="project-card">
+    <h3>📊 Data Visualization Dashboard</h3>
+    <p>Analytics & charts using <strong>Python, Flask, and Chart.js</strong>.</p>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+  <h2>📩 Contact Me</h2>
+  <p>If you'd like to collaborate or hire me, reach out below 👇</p>
+
+  <form>
+    <input type="text" id="name" name="name" placeholder="Your Name" required><br>
+    <input type="email" id="email" name="email" placeholder="Your Email" required><br>
+    <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea><br>
+    <input type="submit" value="Send Message">
+  </form>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2025 Your Name. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
